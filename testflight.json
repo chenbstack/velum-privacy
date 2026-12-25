@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612260024",
-  "notes": "优化\n- 来源测速改用纯 TCP 延迟探测，并优化 iCloud 空间已满提示\n修复\n- 修复杜比视界 Profile 8.1 在 Metal 路径下可能出现的偏色与反色异常",
-  "notesEn": "Improved\n- Switch source latency check to pure TCP probing and refine iCloud storage full alerts\nFixed\n- Fix potential color shift and inversion on Dolby Vision Profile 8.1 in the Metal pipeline"
+  "build": "202612260122",
+  "notes": "修复\n- 修复 WebDAV（如 PikPak 等 302 跳转网盘）完整重新扫描与切换「优先本地海报 / 仅本地 NFO」后，历史失败 NFO 未重读及本地海报/背景图未生效的问题\n- 优化本地图片识别与 NFO 容错，兼容同名海报、-thumb / -landscape 命名及常见非严格格式 NFO，并防止详情页刷新覆盖已启用的本地海报\n- 优化原生网盘测速体验",
+  "notesEn": "Fixed\n- Fixed an issue where local NFO files and local posters/fanart on WebDAV sources (such as PikPak with 302 redirects) were not reloaded after a Full Rescan or after toggling local metadata options\n- Improved local artwork discovery (including same-name images, -thumb, and -landscape) and NFO XML compatibility, and prevented detail refreshes from overwriting local posters when local artwork priority is enabled\n- Improved cloud drive latency testing"
 }
