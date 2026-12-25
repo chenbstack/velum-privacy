@@ -1,5 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612251919",
-  "notes": "新增\n- 完整支持本地 NFO 解析与展示（含导演、演员、发行日期与自定义类型标签）\n- WebDAV / OpenList 来源新增「优先使用本地海报和背景图」与「仅使用本地 NFO（跳过在线刮削）」开关\n优化\n- 恢复 iOS 详情页横版背景图的裁切范围，画面构图更自然\n- 详情页重新匹配时支持强制重读本地 NFO 并清理旧本地图片缓存，同名替换海报立即生效\n修复\n- 修复 PikPak 等支持 302 重定向的 WebDAV 网盘读取 NFO 与外挂字幕失败的问题\n- 修复无 TMDB 匹配或无 NFO 的个人视频未自动加载同目录本地海报/背景图的问题\n- 修复手动「完整重新扫描」在目录未变化时跳过 NFO 读取的问题"
+  "build": "202612252022",
+  "notes": "新增\n- 更新提示支持按当前应用语言自动显示中英文更新记录",
+  "notesEn": "New\n- Update prompts now automatically display release notes in English or Chinese based on your app language"
 }
