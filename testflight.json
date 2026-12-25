@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612252022",
-  "notes": "新增\n- 更新提示支持按当前应用语言自动显示中英文更新记录",
-  "notesEn": "New\n- Update prompts now automatically display release notes in English or Chinese based on your app language"
+  "build": "202612252117",
+  "notes": "- 新增：杜比视界 Profile 7 新增「双层增强 · 杜比视界（实验）」输出模式，支持合成 12-bit 增强层后以原生杜比视界输出（与「双层增强 · HDR（实验）」并列可选）\n- 优化：播放中途遇到片源局部数据损坏时增强容错，并在顶部以非阻塞提示告知位置，可直接拖动跳过损坏片段继续播放",
+  "notesEn": "- Added: Dolby Vision Profile 7 now offers a \"Dual-Layer · Dolby Vision (Beta)\" mode that composites the 12-bit enhancement layer for native Dolby Vision output alongside the HDR compositing mode\n- Improved: Better tolerance for mid-playback corrupt video packets with a non-blocking top notice so you can seek past damaged segments"
 }
