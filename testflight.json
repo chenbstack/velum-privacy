@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612260122",
-  "notes": "修复\n- 修复 WebDAV（如 PikPak 等 302 跳转网盘）完整重新扫描与切换「优先本地海报 / 仅本地 NFO」后，历史失败 NFO 未重读及本地海报/背景图未生效的问题\n- 优化本地图片识别与 NFO 容错，兼容同名海报、-thumb / -landscape 命名及常见非严格格式 NFO，并防止详情页刷新覆盖已启用的本地海报\n- 优化原生网盘测速体验",
-  "notesEn": "Fixed\n- Fixed an issue where local NFO files and local posters/fanart on WebDAV sources (such as PikPak with 302 redirects) were not reloaded after a Full Rescan or after toggling local metadata options\n- Improved local artwork discovery (including same-name images, -thumb, and -landscape) and NFO XML compatibility, and prevented detail refreshes from overwriting local posters when local artwork priority is enabled\n- Improved cloud drive latency testing"
+  "build": "202612261217",
+  "notes": "修复\n- 修复 PikPak 等网盘 WebDAV 跳转至外部 CDN 下载本地海报与背景图时返回 HTTP 406 导致封面全部无法显示的问题\n- 完善本地 NFO 匹配与挂载，兼容单视频目录非同名 NFO、仅含原名的 NFO 及目录同名本地海报/背景图\n- 修复纯本地 NFO 与本地图片作品在聚合库中被错误去重及误发无效在线查询的问题",
+  "notesEn": "Fixed\n- Fixed an issue where local posters and fanart from PikPak and other cloud WebDAV CDNs failed to load with HTTP 406\n- Improved local NFO pairing and folder-named local artwork recognition for single-video folders and custom NFOs\n- Fixed issues where pure local-metadata items could be deduplicated in aggregated libraries or trigger invalid online lookups"
 }
