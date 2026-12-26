@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612262052",
-  "notes": "优化\n- 与 tvOS 同步发版，优化整体播放与稳定性体验",
-  "notesEn": "Improved\n- Synced release with tvOS for general playback and stability improvements"
+  "build": "202612262219",
+  "notes": "优化\n- 同步最新播放核心与稳定性改进",
+  "notesEn": "Improved\n- Synced latest playback core and stability improvements"
 }
