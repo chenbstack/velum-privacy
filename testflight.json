@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612262219",
-  "notes": "优化\n- 同步最新播放核心与稳定性改进",
-  "notesEn": "Improved\n- Synced latest playback core and stability improvements"
+  "build": "202612262335",
+  "notes": "修复\n- 修复 OpenList / AList、网盘及 WebDAV 302 跳转场景下 .strm 无法解析与同目录外挂字幕加载失败的问题\n- 修复部分媒体服务器外挂 SRT 字幕与中文非 UTF-8 编码字幕提示格式无效的问题\n- 修复部分立体声片源手动长按 2× 倍速及松手回切时的卡顿问题\n- 修复订阅卡片观看进度未合并媒体服务器已看进度导致与实际不一致的问题\n- 修复搜索界面卡片片名显示省略号的问题，统一为右侧平滑渐隐\n- 修复部分作品详情页缺少制片地区显示的问题",
+  "notesEn": "Fixed\n- Fixed .strm playback and external sidecar subtitle loading for OpenList / AList, cloud drives, and WebDAV 302 redirects (including PikPak)\n- Fixed SRT and non-UTF-8 external subtitles from media servers failing with invalid format errors\n- Fixed stuttering when holding 2x playback speed and releasing back to 1x on certain E-AC-3 tracks\n- Fixed subscription watch progress not merging episode watched states from media servers\n- Fixed search result card titles showing ellipsis instead of smooth right-edge fade\n- Fixed missing production region info on detail pages when omitted by media servers"
 }
