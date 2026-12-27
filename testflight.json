@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612272047",
-  "notes": "优化\n- 「设置 → 播放 → 片头片尾」改为三档选项（关闭 / 仅显示按钮 / 自动跳过），并补充说明\n\n修复\n- 修复 Emby 已看影片二刷/重看时从首页「继续观看」丢失或排序异常的问题\n- 修复手动拖动进度条后导致同集片尾无法自动跳过，以及自定义片头片尾不自动跳过的问题\n- 修复开启「始终显示网速」时播放器右上角规格角标与常驻网速重叠的问题",
-  "notesEn": "Improved\n- Updated Intro & Outro in Settings > Playback to a 3-mode selector (Off / Button Only / Auto-skip) with clear descriptions\n\nFixed\n- Fixed rewatched Emby movies and episodes disappearing or losing order in Continue Watching\n- Fixed manual seeking disabling outro auto-skip for the rest of the episode and custom skip intervals not auto-skipping\n- Fixed the player format badge overlapping the persistent network speed HUD when controls are hidden"
+  "build": "202612272259",
+  "notes": "- 新增：文件类来源（SMB / WebDAV / OpenList / 本机目录 / 网盘）元数据与图片升级为 4 档获取策略（仅在线刮削 / 在线优先，本地补充 / 本地优先，在线补全 / 仅使用本地），并支持本地透明片名 Logo（PNG/WebP）\n- 新增：自定义片单支持独立排序（默认顺序、添加日期、名称、上映日期、评分及升降序），同步生效于首页钉选片单\n- 优化：重新设计片单详情页顶部视觉与筛选排序抽屉，精简媒体库筛选面板样式\n- 修复：修复 TMDB 片名 Logo 在非中英原语言影片上的缺失问题\n- 修复：修复无季号剧集（如网盘或本地单季剧集）播完不能自动播放下一集的问题\n- 修复：修复 Emby / Jellyfin 详情页版本选择中相同文件出现重复版本的问题",
+  "notesEn": "- New: Upgraded file sources (SMB / WebDAV / OpenList / Local / Cloud) to a 4-tier Metadata & Artwork strategy (Online Only / Online First / Local First / Local Only) with lossless local transparent Clearlogo (PNG/WebP) support\n- New: Added per-playlist sorting options (Custom Order, Date Added, Name, Release Date, Rating, ascending/descending), synced with pinned Home playlists\n- Improved: Redesigned the playlist detail header and filter/sort drawer, and streamlined the library filter sheet\n- Fixed: Improved TMDB Clearlogo language fallback so original-language logos display reliably for non-English/Chinese titles\n- Fixed: Fixed seasonless episodes failing to auto-play the next episode on cloud and local sources\n- Fixed: Deduplicated identical versions shown in Emby / Jellyfin version selection"
 }
