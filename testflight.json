@@ -1,6 +1,6 @@
 {
   "version": "1.2.4",
-  "build": "202612271641",
-  "notes": "修复\n- 修复部分多段蓝光原盘拖动进度条时误判播完并直接退出播放的问题\n- 修复 Emby 剧集看完一集后首页「继续观看」未自动推进到下一集的问题\n- 修复媒体服务器剧集播放页选集列表中的分集简介未及时刷新的问题\n- 修复媒体服务器订阅卡片的已看/未看集数进度与服务器状态不一致的问题",
-  "notesEn": "Fixed\n- Fixed an issue where seeking in multi-segment Blu-ray disc titles could falsely trigger EOF and exit playback\n- Fixed an issue where finishing an Emby episode failed to advance Continue Watching to the next episode\n- Fixed episode overviews in the player episode picker not refreshing until playing the episode\n- Fixed subscription watch progress and unwatched counts getting out of sync with media server state"
+  "build": "202612272047",
+  "notes": "优化\n- 「设置 → 播放 → 片头片尾」改为三档选项（关闭 / 仅显示按钮 / 自动跳过），并补充说明\n\n修复\n- 修复 Emby 已看影片二刷/重看时从首页「继续观看」丢失或排序异常的问题\n- 修复手动拖动进度条后导致同集片尾无法自动跳过，以及自定义片头片尾不自动跳过的问题\n- 修复开启「始终显示网速」时播放器右上角规格角标与常驻网速重叠的问题",
+  "notesEn": "Improved\n- Updated Intro & Outro in Settings > Playback to a 3-mode selector (Off / Button Only / Auto-skip) with clear descriptions\n\nFixed\n- Fixed rewatched Emby movies and episodes disappearing or losing order in Continue Watching\n- Fixed manual seeking disabling outro auto-skip for the rest of the episode and custom skip intervals not auto-skipping\n- Fixed the player format badge overlapping the persistent network speed HUD when controls are hidden"
 }
