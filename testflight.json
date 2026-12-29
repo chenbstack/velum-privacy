@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "build": "202612272357",
-  "notes": "- 修复：兼容网盘中带有伪装图片文件头（如前置 PNG 头）的 MP4 / MKV 视频，解决提示「暂不支持播放此格式（容器）」的问题",
-  "notesEn": "- Fixed: Added automatic support for cloud media files with prepended disguised image headers (such as PNG prefixes on MP4/MKV), fixing unsupported container playback errors"
+  "version": "1.2.5",
+  "build": "202612291509",
+  "notes": "新增\n- 新增飞牛影视（fnOS）媒体服务器来源支持，支持智能粘贴一键填入连接信息\n- 新增纯黑外观模式，全面适配主界面与设置页\n- 通用设置新增自定义应用图标切换\n- 音轨与字幕首选语言新增「片源默认」选项（音轨默认选中）\n- 播放页顶栏右上角新增当前时间显示\n- 杜比视界 Profile 7 双层角标与信息浮层明确标注 FEL / MEL\n优化\n- 优化暗色背景浓度与「添加来源」抽屉布局样式\n- 详情页上滑浏览时自动暂停背景预览视频，并打磨全局微动效与触感反馈\n- 精简英文版杜比视界 Profile 7 设置项文案，避免折行\n修复\n- 修复剧集多集连播后退出播放器回到详情页仍停留在旧集、及偶发进度上报断连导致不显示在继续观看的问题\n- 修复 DTS 音频播放偶发卡顿与高帧率 PGS 字幕拖动/倍速卡顿问题",
+  "notesEn": "New\n- Added fnOS TV media server source support with one-tap smart paste for connection details\n- Added Pure Black appearance mode across main views and settings\n- Added custom alternate app icon selection in General settings\n- Added Source Default option for preferred audio and subtitle languages (default for audio)\n- Added current time display to the top-right player bar\n- Clearly labeled Dolby Vision Profile 7 dual-layer badges and info overlay as FEL or MEL\nImproved\n- Refined dark background contrast and redesigned the Add Source sheet layout\n- Automatically pause hero preview video while scrolling down on detail pages, with polished micro-interactions and haptics\n- Shortened English Dolby Vision Profile 7 option labels to prevent wrapping\nFixed\n- Fixed binge-watching returning to an earlier episode on the detail page and occasional dropped progress updates for Continue Watching\n- Fixed DTS audio playback stutter and high-FPS PGS subtitle freezes during seek or 2x playback"
 }
