@@ -1,6 +1,6 @@
 {
   "version": "1.2.6",
-  "build": "202612310017",
-  "notes": "新增\n- 首页「编辑主页」支持为每个书架独立设置排序方式（最近添加 / 上映日期 / 评分 / 名称）\n- 新增外观独立设置页，支持主题配色切换与专属外观体验\n- 新增多平台评分展示与全新磨砂玻璃首页轮播及详情页设计\n\n优化\n- 优化轮播与详情页视觉渲染性能，支持首页轮播多平台评分预取\n- 优化「编辑主页」恢复默认确认交互为标准弹窗\n\n修复\n- 修复蓝光原盘菜单交互与多处播放稳定性问题\n- 修复单并发网络源拖动进度条后掉速卡顿的问题\n- 修复高帧率 PGS 特效字幕停驻、观看历史同步延迟与 Emby 偶发断连问题\n- 修复百度网盘与 115 网盘域名兼容性问题\n- 恢复杜比视界 Profile 7 FEL / MEL 角标显示",
-  "notesEn": "New\n- Per-shelf sorting in Edit Home (Date Added, Release Date, Rating, Name)\n- Dedicated Appearance settings with accent theme switching and custom styling\n- Redesigned frosted-glass home hero and detail views with multi-platform ratings\n\nImproved\n- Faster hero and detail view blur rendering with multi-platform rating prefetching\n- Standard alert confirmation for Restore Defaults in Edit Home\n\nFixed\n- Improved Blu-ray disc menu compatibility and overall playback reliability\n- Fixed buffering stalls after seeking on single-connection hosts\n- Fixed high-framerate PGS subtitle freeze, watch history sync lag, and intermittent Emby disconnects\n- Fixed domain compatibility issues for Baidu Netdisk and 115 Cloud Drive\n- Restored Dolby Vision Profile 7 FEL / MEL badge display"
+  "build": "202612310224",
+  "notes": "修复\n- 修复部分设备首次安装或切换 Apple 账户后开启 7 天免费试用失败的问题\n- 优化未获取到 App Store 账号凭据时的错误提示",
+  "notesEn": "Fixed\n- Fixed an issue where starting the 7-day free trial could fail on newly installed devices or after switching Apple Accounts\n- Improved the error message when App Store account verification is unavailable"
 }
