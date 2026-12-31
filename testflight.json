@@ -1,6 +1,6 @@
 {
-  "version": "1.2.6",
-  "build": "202612310224",
-  "notes": "修复\n- 修复部分设备首次安装或切换 Apple 账户后开启 7 天免费试用失败的问题\n- 优化未获取到 App Store 账号凭据时的错误提示",
-  "notesEn": "Fixed\n- Fixed an issue where starting the 7-day free trial could fail on newly installed devices or after switching Apple Accounts\n- Improved the error message when App Store account verification is unavailable"
+  "version": "1.2.7",
+  "build": "202612311655",
+  "notes": "- AI 字幕端侧翻译升级为按语言包下载与自动路由，未下载对应语言包时自动回退已安装的 Apple 系统翻译，并按目标语言动态展示可用端侧模型\n- 详情页重新匹配入口整合与界面重设计，拆分为独立电影前新增防误触确认弹窗，新增一键「恢复自动识别」（支持跨目录多季恢复，无需全库重扫）\n- iCloud 跨设备播放进度同步现已覆盖原生网盘，并修复冷启动进度恢复与重复播放未重置问题\n- 新增分季豆瓣评分、SF Pro 字体与字幕加粗开关、单集播出日期、继续观看横图选项及 115 扫码登录客户端切换，支持跨设备静默恢复试用状态\n- 修复 4K 通用 HDR 与大写编码角标、宽屏 PGS 字幕比例与位置、Emby 最新推荐电影、批量下载内存占用、WebDAV BDMV 保险箱及大字号头图布局问题",
+  "notesEn": "- Redesigned on-device AI subtitle translation into downloadable language packs with automatic routing, Apple system translation fallback, and dynamic model filtering by target language\n- Unified Re-Match entry point and redesigned match sheet with a confirmation dialog before splitting into separate movies and one-tap Restore Auto-Match (including cross-folder recovery without a full rescan)\n- Extended iCloud playback position sync to native cloud drives and fixed cold-start position restore and replay reset issues\n- Added per-season Douban ratings, SF Pro font and bold subtitle toggle, episode air dates, continue-watching backdrop option, 115 QR login client selector, and silent cross-device trial restore\n- Fixed 4K HDR and uppercase codec badges, widescreen PGS subtitle aspect ratio and position, Emby latest hero movies, batch download memory usage, WebDAV BDMV vault, and large-font hero layout"
 }
