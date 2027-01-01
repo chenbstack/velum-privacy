@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "build": "202701011926",
-  "notes": "• 全新多来源「片库活动」中心：集中查看各来源扫描进度、最后扫描时间与片库优化状态\n• 详情页右上角「更多」新增无缝「刷新元数据与图片」\n• 优化详情页预览片段功耗与温控：限制循环轮次、限帧 30fps、轻微发热自动停止\n• 修复多层目录 tvshow.nfo 误穿透、重识别后仍显示旧片信息、反馈选图与设置页下拉卡顿\n• 大库冷启动新增阶段进度提示，统一网盘 NFO 策略判定",
-  "notesEn": "• New multi-source Library Activity center with scan progress, last scan time, and optimization status\n• Added seamless Refresh Metadata & Artwork in detail More menu\n• Reduced Hero Clip preview power and heat (loop cap, 30fps cap, thermal stop)\n• Fixed deep-directory tvshow.nfo inheritance, stale detail card after rematch, feedback photo picker flicker, and settings scroll stutter\n• Added slow-launch progress indicator and unified cloud NFO policy"
+  "build": "202701012138",
+  "notes": "修复\n- 修复部分设备播放杜比视界影片时绿色画面偏黄的问题\n- 修复在「设置 → 存储」中清理字幕缓存时，在线下载的字幕缓存未一并清除的问题\n\n优化\n- 下载的字幕和外挂字幕缓存新增定期自动清理，长时间使用不再占满空间\n- 优化离线下载与 iCloud 设置同步体验",
+  "notesEn": "Fixed\n- Fixed green scenes shifting toward yellow when playing Dolby Vision videos on some devices\n- Fixed online subtitle cache not being cleared when clearing subtitle storage in Settings\n\nImproved\n- Added automatic cleanup for downloaded and external subtitle caches\n- Improved offline downloads and iCloud settings sync"
 }
