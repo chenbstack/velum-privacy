@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "build": "202701012138",
-  "notes": "修复\n- 修复部分设备播放杜比视界影片时绿色画面偏黄的问题\n- 修复在「设置 → 存储」中清理字幕缓存时，在线下载的字幕缓存未一并清除的问题\n\n优化\n- 下载的字幕和外挂字幕缓存新增定期自动清理，长时间使用不再占满空间\n- 优化离线下载与 iCloud 设置同步体验",
-  "notesEn": "Fixed\n- Fixed green scenes shifting toward yellow when playing Dolby Vision videos on some devices\n- Fixed online subtitle cache not being cleared when clearing subtitle storage in Settings\n\nImproved\n- Added automatic cleanup for downloaded and external subtitle caches\n- Improved offline downloads and iCloud settings sync"
+  "build": "202701020049",
+  "notes": "新增\n- 播放设置新增「常显片名 Logo」开关\n优化\n- 优化已缓冲范围内拖动进度条的速度，不再清空缓存重新加载\n- 增强网盘同目录外挂字幕匹配，不同命名格式也能自动识别\n- 优化详情页卡片比例与搜索页切换体验\n修复\n- 修复部分杜比视界片源播放中途发绿或偏色的问题\n- 修复 Emby 剧集看完后继续观看未切换到下一集的问题\n- 修复反馈页面添加图片后缩略图错位的问题\n- 修复飞牛影视继续观看与剧集季筛选异常的问题",
+  "notesEn": "New\n- Added an option in playback settings to keep the title logo visible\nImproved\n- Faster seeking within the buffered range without clearing cache and reloading\n- Better matching for external subtitles in the same cloud drive folder\n- Refined detail card proportions and search view transitions\nFixed\n- Fixed green or shifted colors mid-playback on some Dolby Vision videos\n- Fixed Emby Continue Watching not advancing to the next episode after finishing one\n- Fixed misaligned image thumbnails when attaching photos in Feedback\n- Fixed fnOS Continue Watching and season filtering issues"
 }
