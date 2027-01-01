@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "build": "202701011504",
-  "notes": "新增\n- 下载页支持实时展示下载进度、真实海报与更清晰的离线播放状态\n- 支持在系统「文件」App 中访问 Velum 下的 Downloads 下载目录\n\n优化\n- 网盘类来源开启本地优先/仅本地元数据模式时增加风控提示，并统一本地 NFO/图片读取策略\n- 关闭 AC-3 / E-AC-3 解码默认动态范围压缩（DRC），保留完整电影动态表现\n- 整季标记已看与未看合并为单次请求，优化未看计数去重\n\n修复\n- 修复 7 天免费试用状态下授权管理页误报连接失败与加载失败的问题，并补全刷新按钮文案\n- 修复起播时等待进行中的授权刷新，避免误拦截\n- 修复跨年代同名剧集误合并、文件名 Nx265 误判季集及已关闭反馈仍可回复的问题",
-  "notesEn": "New\n- Live download progress, real posters, and clearer offline playback status in Downloads\n- Expose Documents/Downloads in the system Files app\n\nImproved\n- Warn about cloud rate-limit risks when enabling local metadata modes on cloud-like sources, and unify local NFO/artwork reading policy\n- Disable default DRC compression for AC-3 / E-AC-3 decoding to preserve full cinema dynamic range\n- Combine season watched/unwatched marking into a single request and deduplicate unwatched counts\n\nFixed\n- Fixed false offline and load-failed errors on the License Management page during the 7-day free trial, and restored the missing Refresh label\n- Fixed playback start waiting for in-flight license refresh to avoid false blocks\n- Fixed cross-era same-title series merging, Nx265 filename episode misparsing, and replies on closed feedback"
+  "build": "202701011926",
+  "notes": "• 全新多来源「片库活动」中心：集中查看各来源扫描进度、最后扫描时间与片库优化状态\n• 详情页右上角「更多」新增无缝「刷新元数据与图片」\n• 优化详情页预览片段功耗与温控：限制循环轮次、限帧 30fps、轻微发热自动停止\n• 修复多层目录 tvshow.nfo 误穿透、重识别后仍显示旧片信息、反馈选图与设置页下拉卡顿\n• 大库冷启动新增阶段进度提示，统一网盘 NFO 策略判定",
+  "notesEn": "• New multi-source Library Activity center with scan progress, last scan time, and optimization status\n• Added seamless Refresh Metadata & Artwork in detail More menu\n• Reduced Hero Clip preview power and heat (loop cap, 30fps cap, thermal stop)\n• Fixed deep-directory tvshow.nfo inheritance, stale detail card after rematch, feedback photo picker flicker, and settings scroll stutter\n• Added slow-launch progress indicator and unified cloud NFO policy"
 }
