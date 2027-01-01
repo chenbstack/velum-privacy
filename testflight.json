@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "build": "202701020049",
-  "notes": "新增\n- 播放设置新增「常显片名 Logo」开关\n优化\n- 优化已缓冲范围内拖动进度条的速度，不再清空缓存重新加载\n- 增强网盘同目录外挂字幕匹配，不同命名格式也能自动识别\n- 优化详情页卡片比例与搜索页切换体验\n修复\n- 修复部分杜比视界片源播放中途发绿或偏色的问题\n- 修复 Emby 剧集看完后继续观看未切换到下一集的问题\n- 修复反馈页面添加图片后缩略图错位的问题\n- 修复飞牛影视继续观看与剧集季筛选异常的问题",
-  "notesEn": "New\n- Added an option in playback settings to keep the title logo visible\nImproved\n- Faster seeking within the buffered range without clearing cache and reloading\n- Better matching for external subtitles in the same cloud drive folder\n- Refined detail card proportions and search view transitions\nFixed\n- Fixed green or shifted colors mid-playback on some Dolby Vision videos\n- Fixed Emby Continue Watching not advancing to the next episode after finishing one\n- Fixed misaligned image thumbnails when attaching photos in Feedback\n- Fixed fnOS Continue Watching and season filtering issues"
+  "build": "202701020142",
+  "notes": "修复\n- 修复影片详情页下载进度一直停在 0% 的问题\n- 修复下载时详情页右上角更多菜单闪烁的问题",
+  "notesEn": "Fixed\n- Fixed download progress on the detail page staying stuck at 0%\n- Fixed flickering of the top-right more menu on the detail page while downloading"
 }
