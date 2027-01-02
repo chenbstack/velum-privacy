@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "build": "202701020142",
-  "notes": "修复\n- 修复影片详情页下载进度一直停在 0% 的问题\n- 修复下载时详情页右上角更多菜单闪烁的问题",
-  "notesEn": "Fixed\n- Fixed download progress on the detail page staying stuck at 0%\n- Fixed flickering of the top-right more menu on the detail page while downloading"
+  "build": "202701022254",
+  "notes": "优化：\n- 优化 115 与百度网盘播放时的加载速度与稳定性\n- 优化网盘账号登录失效时的检测与重新登录提示\n修复：\n- 修复杜比视界播放时容易变色、色调不稳和小窗偏色的问题\n- 修复折叠屏展开状态下详情页下滑返回露黑底的问题\n- 修复播放时片名标志偶尔显示成缩略图的问题",
+  "notesEn": "Improved:\n- Improved playback loading speed and stability for 115 and Baidu Netdisk\n- Improved cloud drive sign-in expiration detection and re-login prompts\nFixed:\n- Fixed color shifting and picture-in-picture tint issues during Dolby Vision playback\n- Fixed a black background appearing when swiping down from the detail page on unfolded screens\n- Fixed title logos occasionally showing thumbnails instead during playback"
 }
